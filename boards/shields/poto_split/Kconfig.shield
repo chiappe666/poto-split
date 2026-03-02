@@ -1,0 +1,8 @@
+config SHIELD_POTO_SPLIT_LEFT
+    def_bool $(shields_list_contains,poto_split_left)
+
+config SHIELD_POTO_SPLIT_RIGHT
+    def_bool $(shields_list_contains,poto_split_right)
+
+config SHIELD_POTO_SPLIT_DONGLE
+    def_bool $(shields_list_contains,poto_split_dongle)
