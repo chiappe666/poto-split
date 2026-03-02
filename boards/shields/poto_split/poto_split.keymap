@@ -11,7 +11,7 @@
         compatible = "zmk,keymap";
 
         default_layer {
-            display-name = "default"
+            display-name = "default";
             bindings = <
                 &gresc    &kp N1 &kp N2 &kp N3 &kp N4 &kp N5                          &kp N6   &kp N7 &kp N8    &kp N9  &kp N0   &kp BACKSPACE
                 &kp TAB   &kp Q  &kp W  &kp E  &kp R  &kp T                           &kp Y    &kp U  &kp I     &kp O   &kp P    &kp DELETE
@@ -21,12 +21,12 @@
             >;
         };
         config_layer {
-            display-name = "config"
+            display-name = "config";
             bindings = <
                 &trans &trans &trans &trans &trans &trans                         &trans &trans &trans &trans &trans &trans
                 &trans &trans &trans &trans &trans &trans                         &trans &trans &trans &trans &trans &trans
                 &trans &trans &trans &trans &trans &trans                         &trans &trans &trans &trans &trans &trans
-                &studio_unlock &trans &trans &trans &trans &trans                         &trans &trans &trans &trans &trans &trans
+                &studio_unlock &trans &trans &trans &trans &trans                 &trans &trans &trans &trans &trans &trans
                                             &trans &trans &trans    &trans &trans &trans
             >;
         };
